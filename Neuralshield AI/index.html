@@ -1,0 +1,1488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NeuralShield AI | Cyber Defense Command Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+
+            <div class="brand-text">
+                <h2>NEURAL<span>SHIELD</span></h2>
+                <small>AI CYBER DEFENSE</small>
+            </div>
+
+            <button class="sidebar-toggle" id="sidebarToggle" type="button">
+                <i data-lucide="panel-left-close"></i>
+            </button>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="side-nav">
+
+            <a href="#" class="nav-link active" data-page="home">
+                <i data-lucide="house"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="problem">
+                <i data-lucide="shield-alert"></i>
+                <span>Cybersecurity Challenge</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="dashboard">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="modules">
+                <i data-lucide="blocks"></i>
+                <span>Detection Modules</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="analyzer">
+                <i data-lucide="scan-search"></i>
+                <span>Threat Analyzer</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="networkMonitor">
+                <i data-lucide="network"></i>
+                <span>Network Security Monitor</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="advancedModules">
+                <i data-lucide="layers"></i>
+                <span>Advanced Tools</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="threatIntelligence">
+                <i data-lucide="globe-2"></i>
+                <span>Threat Intelligence Map</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="digitalForensics">
+                <i data-lucide="file-search"></i>
+                <span>Digital Forensics Lab</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="attackSurface">
+                <i data-lucide="radar"></i>
+                <span>Attack Surface Discovery</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="aiAgent">
+                <i data-lucide="bot"></i>
+                <span>AI Agent</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="attackLifecycle">
+                <i data-lucide="git-branch"></i>
+                <span>Attack Lifecycle</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="incidentResponse">
+                <i data-lucide="shield-check"></i>
+                <span>Incident Response</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="analytics">
+                <i data-lucide="chart-no-axes-combined"></i>
+                <span>Security Analytics</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="history">
+                <i data-lucide="history"></i>
+                <span>Analysis History</span>
+            </a>
+
+            <a href="#" class="nav-link" data-page="safety">
+                <i data-lucide="lock-keyhole"></i>
+                <span>Cyber Safety Center</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="system-status">
+                <span class="status-dot"></span>
+
+                <div>
+                    <strong>System Status</strong>
+                    <small>Defense Interface Ready</small>
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" type="button">
+                    <i data-lucide="menu"></i>
+                </button>
+
+                <div>
+                    <h3 id="pageTitle">Home</h3>
+                    <small>NeuralShield AI / Cyber Defense Center</small>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="top-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+
+                <div class="profile-icon">
+                    <i data-lucide="user-round"></i>
+                </div>
+
+            </div>
+
+        </header>
+
+        <section id="home" class="active-screen">
+
+            <div class="hero">
+
+                <div class="hero-content">
+
+                    <div class="hero-badge">
+                        <span class="status-dot"></span>
+                        CYBER DEFENSE SYSTEM ONLINE
+                    </div>
+
+                    <h1>
+                        Protect Your Digital World With
+                        <span>NeuralShield AI</span>
+                    </h1>
+
+                    <p>
+                        An intelligent cybersecurity analysis platform designed
+                        to identify suspicious messages, phishing attempts,
+                        unsafe links and potential digital threats.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="primary-btn" type="button" data-go="analyzer">
+                            <i data-lucide="scan-search"></i>
+                            Start Threat Analysis
+                        </button>
+
+                        <button class="secondary-btn" type="button" data-go="modules">
+                            Explore Modules
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-features">
+
+                        <div>
+                            <i data-lucide="message-square-warning"></i>
+                            <span>Message Analysis</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="link"></i>
+                            <span>URL Review</span>
+                        </div>
+
+                        <div>
+                            <i data-lucide="shield-check"></i>
+                            <span>Threat Detection</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="shield-container">
+
+                        <div class="shield-orbit orbit-one"></div>
+                        <div class="shield-orbit orbit-two"></div>
+
+                        <div class="shield-core">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card">
+                        <i data-lucide="lock"></i>
+                        <span>Security Protected</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <h2>Cyber Defense Overview</h2>
+                    <p>Explore the security features available in the platform.</p>
+                </div>
+            </div>
+
+            <div class="modules-grid">
+
+                <div class="module-card">
+                    <i data-lucide="scan-search"></i>
+                    <h3>Threat Analyzer</h3>
+                    <p>Analyze suspicious text, messages, links and file names.</p>
+                    <button class="module-btn" type="button" data-module="text">
+                        Open Analyzer <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="globe"></i>
+                    <h3>URL Security</h3>
+                    <p>Review URLs for suspicious patterns and warning indicators.</p>
+                    <button class="module-btn" type="button" data-module="url">
+                        Check URL <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="network"></i>
+                    <h3>Network Security Monitor</h3>
+                    <p>Analyze uploaded network logs for suspicious activity patterns.</p>
+                    <button class="primary-btn" type="button" data-go="networkMonitor">
+                        Open Network Monitor
+                    </button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="bot"></i>
+                    <h3>AI Security Agent</h3>
+                    <p>Ask cybersecurity questions and receive security guidance.</p>
+                    <button class="primary-btn" type="button" data-go="aiAgent">
+                        Open Agent
+                    </button>
+                </div>
+
+            </div>
+
+            <footer class="footer">
+                <div>
+                    <strong>NEURALSHIELD AI</strong>
+                    <p>Intelligent Cyber Defense Platform</p>
+                </div>
+            </footer>
+
+        </section>
+
+        <section id="problem">
+
+            <div class="section-heading">
+                <div>
+                    <h2>The Cybersecurity Challenge</h2>
+                    <p>Understanding common digital security threats.</p>
+                </div>
+            </div>
+
+            <div class="problem-intro">
+
+                <h2>Why Cybersecurity Matters</h2>
+
+                <p>
+                    Digital communication, online banking and social media
+                    have become part of everyday life. However, cybercriminals
+                    use deceptive messages, phishing links and fake websites
+                    to trick users into sharing sensitive information.
+                </p>
+
+                <p>
+                    NeuralShield AI provides a simple analysis interface
+                    to help users recognize suspicious patterns before
+                    trusting digital content.
+                </p>
+
+            </div>
+
+            <div class="modules-grid">
+
+                <div class="module-card">
+                    <i data-lucide="mail-warning"></i>
+                    <h3>Phishing Attacks</h3>
+                    <p>Fake messages and websites designed to steal personal information.</p>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="badge-alert"></i>
+                    <h3>Online Scams</h3>
+                    <p>Fraudulent offers, fake rewards and misleading payment requests.</p>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="bug"></i>
+                    <h3>Malicious Content</h3>
+                    <p>Suspicious downloads and content that may expose devices to risk.</p>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="user-round-search"></i>
+                    <h3>Social Engineering</h3>
+                    <p>Manipulation techniques used to obtain confidential information.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="dashboard" class="dashboard-page">
+            <div class="section-heading">
+                <div>
+                    <span class="dashboard-eyebrow">SECURITY OVERVIEW / LIVE STATISTICS</span>
+                    <h2>Cyber Defense Dashboard</h2>
+                    <p>View your analysis activity and understand the risk levels detected by NeuralShield AI.</p>
+                </div>
+                <button class="secondary-btn" id="refreshDashboardBtn" type="button">
+                    <i data-lucide="refresh-cw"></i> Refresh Dashboard
+                </button>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="stat-card dashboard-stat">
+                    <i data-lucide="scan-line"></i>
+                    <p>Total Analyses</p>
+                    <h2 id="totalScans">0</h2>
+                    <span>All scans recorded</span>
+                </div>
+                <div class="stat-card dashboard-stat safe-stat">
+                    <i data-lucide="shield-check"></i>
+                    <p>Safe Results</p>
+                    <h2 id="safeResults">0</h2>
+                    <span>Low-risk content</span>
+                </div>
+                <div class="stat-card dashboard-stat warning-stat">
+                    <i data-lucide="alert-triangle"></i>
+                    <p>Suspicious Results</p>
+                    <h2 id="suspiciousResults">0</h2>
+                    <span>Needs attention</span>
+                </div>
+                <div class="stat-card dashboard-stat danger-stat">
+                    <i data-lucide="shield-alert"></i>
+                    <p>High Risk Results</p>
+                    <h2 id="highRisk">0</h2>
+                    <span>Potential threats</span>
+                </div>
+            </div>
+
+            <div class="dashboard-grid dashboard-charts">
+                <div class="chart-card">
+                    <div class="dashboard-chart-heading">
+                        <div><h3>Threat Risk Distribution</h3><p>Breakdown of all analyzed results</p></div>
+                        <i data-lucide="chart-pie"></i>
+                    </div>
+                    <div class="chart-area"><canvas id="riskChart"></canvas></div>
+                </div>
+                <div class="chart-card">
+                    <div class="dashboard-chart-heading">
+                        <div><h3>Analysis Categories</h3><p>Activity by detected category</p></div>
+                        <i data-lucide="chart-column"></i>
+                    </div>
+                    <div class="chart-area"><canvas id="categoryChart"></canvas></div>
+                </div>
+            </div>
+
+            <div class="dashboard-shortcuts">
+                <div><span class="dashboard-eyebrow">QUICK ACCESS</span><h3>Continue protecting your digital activity</h3>
+                    <p>Open a security tool to analyze a message, website, or network log.</p></div>
+                <div class="dashboard-shortcut-actions">
+                    <button class="primary-btn" type="button" data-go="analyzer"><i data-lucide="scan-search"></i> Open Threat Analyzer</button>
+                    <button class="secondary-btn" type="button" data-go="networkMonitor"><i data-lucide="network"></i> Network Monitor</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="modules">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Detection Modules</h2>
+                    <p>Select a module to begin security analysis.</p>
+                </div>
+            </div>
+
+            <div class="modules-grid">
+
+                <div class="module-card">
+                    <i data-lucide="message-circle"></i>
+                    <h3>WhatsApp Analysis</h3>
+                    <p>Review suspicious WhatsApp messages and scam content.</p>
+                    <button class="module-btn" type="button" data-module="whatsapp">Analyze WhatsApp</button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="messages-square"></i>
+                    <h3>SMS Analysis</h3>
+                    <p>Review suspicious SMS messages and fraudulent alerts.</p>
+                    <button class="module-btn" type="button" data-module="sms">Analyze SMS</button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="mail"></i>
+                    <h3>Email Analysis</h3>
+                    <p>Check email content for phishing and social engineering indicators.</p>
+                    <button class="module-btn" type="button" data-module="email">Analyze Email</button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="link"></i>
+                    <h3>URL Analysis</h3>
+                    <p>Review suspicious links for potentially unsafe patterns.</p>
+                    <button class="module-btn" type="button" data-module="url">Analyze URL</button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="globe"></i>
+                    <h3>Website Analysis</h3>
+                    <p>Review website addresses and suspicious website text.</p>
+                    <button class="module-btn" type="button" data-module="website">Analyze Website</button>
+                </div>
+
+                <div class="module-card">
+                    <i data-lucide="file-search"></i>
+                    <h3>File Name Review</h3>
+                    <p>Review a selected file name for suspicious indicators.</p>
+                    <button class="module-btn" type="button" data-module="file">Review File</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="analyzer">
+
+    <div class="section-heading analyzer-heading">
+
+        <div>
+            <span class="analyzer-eyebrow">
+                <i data-lucide="shield-check"></i>
+                CYBER THREAT INTELLIGENCE
+            </span>
+
+            <h2>Threat Investigation Lab</h2>
+
+            <p>Advanced digital content inspection and suspicious activity detection.</p>
+        </div>
+
+        <div class="analyzer-header-status">
+            <span class="live-indicator"></span>
+            ANALYSIS ENGINE
+            <strong>READY</strong>
+        </div>
+
+    </div>
+
+    <div class="analyzer-workspace">
+
+        <div class="analyzer-workspace-heading">
+            <div>
+                <span class="analyzer-small-label">INVESTIGATION WORKSPACE</span>
+                <h3>New Security Analysis</h3>
+                <p>Select a content type and submit it for analysis.</p>
+            </div>
+
+            <div class="analyzer-workspace-icon">
+                <i data-lucide="scan-search"></i>
+            </div>
+        </div>
+
+        <div class="analyzer-tabs">
+
+            <button class="analyzer-tab active" type="button" data-module="text">
+                <i data-lucide="message-square"></i> Text
+            </button>
+
+            <button class="analyzer-tab" type="button" data-module="whatsapp">
+                <i data-lucide="message-circle"></i> WhatsApp
+            </button>
+
+            <button class="analyzer-tab" type="button" data-module="sms">
+                <i data-lucide="messages-square"></i> SMS
+            </button>
+
+            <button class="analyzer-tab" type="button" data-module="email">
+                <i data-lucide="mail"></i> Email
+            </button>
+
+            <button class="analyzer-tab" type="button" data-module="url">
+                <i data-lucide="link"></i> URL
+            </button>
+
+            <button class="analyzer-tab" type="button" data-module="website">
+                <i data-lucide="globe"></i> Website
+            </button>
+
+            <button class="analyzer-tab" type="button" data-module="file">
+                <i data-lucide="file-search"></i> File
+            </button>
+
+        </div>
+
+        <input type="hidden" id="selectedModule" value="text">
+
+        <div class="analyzer-input-area">
+
+            <div class="analyzer-label-row">
+                <label for="threatInput">
+                    <i data-lucide="terminal"></i>
+                    INPUT CONTENT FOR ANALYSIS
+                </label>
+
+                <span class="input-security-tag">
+                    <i data-lucide="lock"></i>
+                    SECURE INPUT
+                </span>
+            </div>
+
+            <textarea
+                id="threatInput"
+                class="analyzer-input"
+                placeholder="Paste suspicious messages, emails, URLs or other digital content here..."
+                rows="7"
+            ></textarea>
+
+            <div class="input-footer">
+                <span id="characterCount">0 characters</span>
+                <span>Content inspection workspace</span>
+            </div>
+
+        </div>
+
+        <div class="example-buttons">
+
+            <button class="secondary-btn" id="safeExample" type="button">
+                <i data-lucide="check-circle"></i>
+                Load Safe Example
+            </button>
+
+            <button class="secondary-btn" id="dangerExample" type="button">
+                <i data-lucide="alert-triangle"></i>
+                Load Suspicious Example
+            </button>
+
+        </div>
+
+        <div class="upload-area" id="uploadArea" style="display:none;">
+
+            <i data-lucide="upload-cloud"></i>
+
+            <h3>File Name Review</h3>
+
+            <p>Select a file to review its name.</p>
+
+            <input type="file" id="fileInput">
+
+            <p id="fileName">No file selected</p>
+
+        </div>
+
+        <div class="analyzer-actions">
+
+            <button class="primary-btn" id="analyzeButton" type="button">
+                <i data-lucide="scan-search"></i>
+                Analyze Threat
+            </button>
+
+            <button class="secondary-btn" id="clearButton" type="button">
+                <i data-lucide="trash-2"></i>
+                Clear Workspace
+            </button>
+
+        </div>
+
+        <div class="analyzer-security-note">
+            <i data-lucide="info"></i>
+            <span>Analysis results depend on the configured detection engine.</span>
+        </div>
+
+    </div>
+
+    <div class="analysis-result" id="result" style="display:none;">
+
+        <div class="result-header">
+
+            <div>
+                <span class="result-eyebrow">THREAT INTELLIGENCE REPORT</span>
+                <h2 id="resultStatus">SAFE</h2>
+            </div>
+
+            <div class="risk-score-area">
+                <span>RISK SCORE</span>
+                <h2 id="riskScore">0%</h2>
+            </div>
+
+        </div>
+
+        <div class="result-details">
+
+            <div class="result-panel">
+
+                <h3>
+                    <i data-lucide="activity"></i>
+                    Analysis Summary
+                </h3>
+
+                <p id="resultDescription">Analysis completed.</p>
+                <p id="resultMessage">Analysis result received.</p>
+
+            </div>
+
+            <div class="result-panel">
+
+                <h3>
+                    <i data-lucide="alert-circle"></i>
+                    Detected Indicators
+                </h3>
+
+                <ul id="reasons">
+                    <li>No indicators returned.</li>
+                </ul>
+
+            </div>
+
+            <div class="result-panel">
+
+                <h3>
+                    <i data-lucide="shield-check"></i>
+                    Recommendations
+                </h3>
+
+                <ul id="recommendations">
+                    <li>Continue following safe online practices.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="explanation-box">
+
+            <button class="secondary-btn" id="understandBtn" type="button">
+                <i data-lucide="book-open"></i>
+                Understand This Result
+            </button>
+
+            <div id="explanation" style="display:none;">
+                <p id="explanationText"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="networkMonitor" class="network-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="network-eyebrow">NETWORK INTELLIGENCE / LOG ANALYSIS</span>
+            <h2>Network Threat Intelligence</h2>
+            <p>Inspect network logs, identify suspicious activity and review potential security risks.</p>
+        </div>
+    </div>
+
+    <div class="network-workspace">
+
+        <div class="network-workspace-header">
+            <div class="network-icon">
+                <i data-lucide="network"></i>
+            </div>
+            <div>
+                <span class="network-live-label">SECURITY TOOL</span>
+                <h3>Network Log Analyzer</h3>
+                <p>Rule-based network event inspection</p>
+            </div>
+            <span class="network-tool-status">
+                <span></span> READY
+            </span>
+        </div>
+
+        <div class="network-info">
+            <i data-lucide="info"></i>
+            <p>
+                Upload a network log file to inspect suspicious activity.
+                This tool analyzes uploaded logs only; it does not capture
+                live network traffic or automatically block connections.
+            </p>
+        </div>
+
+        <div class="network-upload-area" id="networkUploadArea">
+
+            <div class="network-upload-icon">
+                <i data-lucide="cloud-upload"></i>
+            </div>
+
+            <h3>Upload Network Log File</h3>
+            <p>Select a security log from your computer for analysis.</p>
+
+            <label for="networkLogFile" class="network-file-label">
+                <i data-lucide="folder-open"></i>
+                Choose Log File
+            </label>
+
+            <input
+                type="file"
+                id="networkLogFile"
+                accept=".log,.txt,text/plain"
+            >
+
+            <p id="networkFileName" class="network-file-name">
+                No file selected
+            </p>
+
+            <span class="network-file-hint">SUPPORTED: .LOG / .TXT · MAXIMUM 2 MB</span>
+
+        </div>
+
+        <div class="analyzer-actions network-actions">
+
+            <button class="primary-btn" id="networkAnalyzeBtn" type="button">
+                <i data-lucide="scan-search"></i>
+                Analyze Network Logs
+            </button>
+
+            <button class="secondary-btn" id="networkClearBtn" type="button">
+                <i data-lucide="rotate-ccw"></i>
+                Reset
+            </button>
+
+        </div>
+
+        <p id="networkStatusMessage" class="tool-note network-status-message" aria-live="polite"></p>
+
+    </div>
+
+    <div class="analysis-result network-results" id="networkResult" style="display:none;">
+
+        <div class="network-results-heading">
+            <div>
+                <span class="network-eyebrow">THREAT INTELLIGENCE REPORT</span>
+                <h2>Network Analysis Results</h2>
+                <p>Summary of detected events from the uploaded log file.</p>
+            </div>
+            <div class="network-report-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+        </div>
+
+        <div class="result-header network-risk-header">
+
+            <div>
+                <span>NETWORK RISK CLASSIFICATION</span>
+                <h2 id="networkRiskStatus">SAFE</h2>
+            </div>
+
+            <div class="risk-score-area">
+                <span>Risk Score</span>
+                <h2 id="networkRiskScore">0/100</h2>
+            </div>
+
+        </div>
+
+        <div class="network-metrics-grid">
+
+            <div class="stat-card network-metric-card">
+                <div class="network-metric-icon"><i data-lucide="file-text"></i></div>
+                <p>Total Log Lines</p>
+                <h2 id="networkTotalLines">0</h2>
+                <span>Records inspected</span>
+            </div>
+
+            <div class="stat-card network-metric-card">
+                <div class="network-metric-icon"><i data-lucide="lock-keyhole"></i></div>
+                <p>Failed Login Attempts</p>
+                <h2 id="networkFailedLogins">0</h2>
+                <span>Authentication events</span>
+            </div>
+
+            <div class="stat-card network-metric-card">
+                <div class="network-metric-icon"><i data-lucide="globe"></i></div>
+                <p>Unique Source IPs</p>
+                <h2 id="networkUniqueIPs">0</h2>
+                <span>Detected addresses</span>
+            </div>
+
+            <div class="stat-card network-metric-card">
+                <div class="network-metric-icon"><i data-lucide="network"></i></div>
+                <p>Sensitive Port Events</p>
+                <h2 id="networkSensitivePorts">0</h2>
+                <span>Port-related events</span>
+            </div>
+
+        </div>
+
+        <div class="network-details-grid">
+
+            <div class="result-panel network-detail-panel">
+                <h3>
+                    <i data-lucide="alert-triangle"></i>
+                    Security Alerts
+                </h3>
+                <div id="networkAlerts">
+                    <p>No alerts available.</p>
+                </div>
+            </div>
+
+            <div class="result-panel network-detail-panel">
+                <h3>
+                    <i data-lucide="globe"></i>
+                    Source IP Summary
+                </h3>
+                <div id="networkIPSummary">
+                    <p>No IP information available.</p>
+                </div>
+            </div>
+
+            <div class="result-panel network-detail-panel network-recommendation-panel">
+                <h3>
+                    <i data-lucide="shield-check"></i>
+                    Security Recommendations
+                </h3>
+                <ul id="networkRecommendations">
+                    <li>Review your network security logs regularly.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <p id="networkResultMessage" class="tool-note network-result-message"></p>
+
+    </div>
+
+</section>
+
+<section id="advancedModules" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">SECURITY INTELLIGENCE / TOOLKIT</span>
+            <h2>Advanced Security Tools</h2>
+            <p>Investigate domains, inspect email indicators and review mobile application permissions.</p>
+        </div>
+    </div>
+
+    <div class="premium-intro">
+        <div>
+            <span class="eyebrow">THREAT INVESTIGATION LAB</span>
+            <h3>Additional Security Analysis</h3>
+            <p>Use these tools to examine common security indicators and improve digital safety awareness.</p>
+        </div>
+        <i data-lucide="scan-eye"></i>
+    </div>
+
+    <div class="premium-tool-grid">
+
+        <div class="advanced-card premium-tool-card">
+            <div class="advanced-card-heading">
+                <i data-lucide="globe"></i>
+                <div>
+                    <span class="eyebrow">TOOL 01</span>
+                    <h3>Domain Security Review</h3>
+                    <p>Inspect URLs for suspicious patterns.</p>
+                </div>
+            </div>
+
+            <label for="domainInput">Domain or URL</label>
+            <input type="text" id="domainInput" class="analyzer-input" placeholder="https://example.com">
+
+            <div class="example-buttons">
+                <button class="secondary-btn" id="domainSafeExample" type="button">Safe Example</button>
+                <button class="secondary-btn" id="domainDangerExample" type="button">Suspicious Example</button>
+            </div>
+
+            <button class="primary-btn" id="domainAnalyzeBtn" type="button">
+                <i data-lucide="scan-search"></i> Review Domain
+            </button>
+
+            <div class="tool-result" id="domainResult" style="display:none;"></div>
+            <p class="tool-note">Preliminary pattern review only. This is not a live domain reputation or malware scan.</p>
+        </div>
+
+        <div class="advanced-card premium-tool-card">
+            <div class="advanced-card-heading">
+                <i data-lucide="mail-check"></i>
+                <div>
+                    <span class="eyebrow">TOOL 02</span>
+                    <h3>Email Header Review</h3>
+                    <p>Review sender details and authentication indicators.</p>
+                </div>
+            </div>
+
+            <label for="headerFrom">Sender Address</label>
+            <input type="email" id="headerFrom" class="analyzer-input" placeholder="sender@example.com">
+
+            <label for="headerReply">Reply-To Address</label>
+            <input type="email" id="headerReply" class="analyzer-input" placeholder="reply@example.com">
+
+            <label for="headerAuth">Authentication Result</label>
+            <select id="headerAuth" class="analyzer-input">
+                <option value="pass">Pass</option>
+                <option value="fail">Fail</option>
+                <option value="none">Not provided</option>
+            </select>
+
+            <label for="headerSubject">Email Subject</label>
+            <input type="text" id="headerSubject" class="analyzer-input" placeholder="Enter email subject">
+
+            <div class="example-buttons">
+                <button class="secondary-btn" id="emailSafeExample" type="button">Safe Example</button>
+                <button class="secondary-btn" id="emailDangerExample" type="button">Suspicious Example</button>
+            </div>
+
+            <button class="primary-btn" id="emailHeaderBtn" type="button">
+                <i data-lucide="shield-check"></i> Review Email Headers
+            </button>
+
+            <div class="tool-result" id="emailHeaderResult" style="display:none;"></div>
+            <p class="tool-note">Results depend on the supplied information. Actual email server authentication is not verified.</p>
+        </div>
+
+        <div class="advanced-card premium-tool-card">
+            <div class="advanced-card-heading">
+                <i data-lucide="smartphone"></i>
+                <div>
+                    <span class="eyebrow">TOOL 03</span>
+                    <h3>Mobile App Permission Review</h3>
+                    <p>Examine permissions requested by an application.</p>
+                </div>
+            </div>
+
+            <div class="permission-list premium-permissions">
+                <label><input type="checkbox" id="permissionContacts"> Contacts</label>
+                <label><input type="checkbox" id="permissionCamera"> Camera</label>
+                <label><input type="checkbox" id="permissionLocation"> Location</label>
+                <label><input type="checkbox" id="permissionMicrophone"> Microphone</label>
+                <label><input type="checkbox" id="permissionSMS"> SMS</label>
+                <label><input type="checkbox" id="permissionStorage"> File and Storage</label>
+            </div>
+
+            <div class="example-buttons">
+                <button class="secondary-btn" id="permissionSafeExample" type="button">Safe Example</button>
+                <button class="secondary-btn" id="permissionDangerExample" type="button">Multiple Permissions Example</button>
+            </div>
+
+            <button class="primary-btn" id="permissionAnalyzeBtn" type="button">
+                <i data-lucide="scan"></i> Review Permissions
+            </button>
+
+            <div class="tool-result" id="permissionResult" style="display:none;"></div>
+            <p class="tool-note">A permission alone does not prove malicious activity. Check whether it matches the app's purpose.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="aiAgent" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">AI INTELLIGENCE / ASSISTANCE</span>
+            <h2>NeuralShield AI Agent</h2>
+            <p>Your cybersecurity awareness and assistance workspace.</p>
+        </div>
+    </div>
+
+    <div class="ai-agent-box premium-agent">
+
+        <div class="agent-header">
+            <div class="agent-avatar">
+                <i data-lucide="bot"></i>
+            </div>
+            <div>
+                <span class="eyebrow">NEURALSHIELD INTELLIGENCE</span>
+                <h3>NeuralShield Assistant</h3>
+                <p><span class="status-dot"></span> Ready to assist</p>
+            </div>
+            <div class="agent-online-label">ASSISTANT ONLINE</div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="chat-message bot-message">
+                <div class="message-avatar">
+                    <i data-lucide="bot"></i>
+                </div>
+                <div class="message-content">
+                    <p>Hello! I am NeuralShield AI. Ask me your own questions about cybersecurity, networking, ethical hacking, Python, programming, databases, computer science or your project. You are not limited to the suggested questions.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="quick-prompt-heading">SUGGESTED TOPICS — OR ASK ANYTHING</div>
+
+        <div class="quick-prompts">
+            <button class="quick-prompt" type="button" data-prompt="Explain the OSI model with a simple example.">OSI model</button>
+            <button class="quick-prompt" type="button" data-prompt="What is the difference between TCP and UDP?">TCP vs UDP</button>
+            <button class="quick-prompt" type="button" data-prompt="Explain ethical hacking and its phases.">Ethical hacking</button>
+            <button class="quick-prompt" type="button" data-prompt="What is SQL injection and how can developers prevent it?">SQL injection</button>
+            <button class="quick-prompt" type="button" data-prompt="Teach me Python functions with an example.">Python basics</button>
+            <button class="quick-prompt" type="button" data-prompt="How does DNS work?">DNS</button>
+            <button class="quick-prompt" type="button" data-prompt="Explain SHA-256 hashing in simple words.">SHA-256</button>
+            <button class="quick-prompt" type="button" data-prompt="How does my NeuralShield Flask backend work?">My project</button>
+        </div>
+
+        
+<div class="chat-input-area">
+    <input type="text" id="chatInput" placeholder="Ask anything about cybersecurity, networking, Python, programming...">
+
+    <button class="primary-btn" id="sendMessageBtn" type="button">
+        <i data-lucide="send"></i> Send
+    </button>
+
+    <button class="secondary-btn voice-control-btn" id="voiceInputBtn" type="button" title="Speak your question">
+        <i data-lucide="mic"></i>
+    </button>
+
+    <button class="secondary-btn voice-control-btn" id="voiceOutputBtn" type="button" title="Toggle voice replies">
+        <i data-lucide="volume-2"></i>
+    </button>
+
+    <button class="secondary-btn voice-control-btn" id="stopVoiceBtn" type="button" title="Stop speaking">
+        <i data-lucide="volume-x"></i>
+    </button>
+
+    <button class="secondary-btn" id="clearChatBtn" type="button" title="Clear conversation">
+        <i data-lucide="trash-2"></i>
+    </button>
+</div>
+
+<p id="voiceStatus" class="ai-mode-note" aria-live="polite">
+    🎤 Voice Assistant Ready
+</p>
+
+<p class="ai-mode-note" id="aiModeNote">Connecting to NeuralShield AI...</p>
+
+    </div>
+</section>
+
+<section id="threatIntelligence" class="premium-page new-intelligence-page">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">GLOBAL SECURITY / THREAT INTELLIGENCE</span>
+            <h2>Global Threat Intelligence Map</h2>
+            <p>Explore sample threat events and understand how intelligence dashboards organise threat information.</p>
+        </div>
+        <button class="secondary-btn" id="refreshThreatIntelBtn" type="button"><i data-lucide="refresh-cw"></i> Refresh demo feed</button>
+    </div>
+
+    <div class="demo-disclaimer"><i data-lucide="info"></i><span>DEMO MODE — The locations and events below are simulated sample records, not live attacks or verified threat feeds.</span></div>
+
+    <div class="intel-summary-grid">
+        <div class="intel-stat"><span>EVENTS IN DEMO FEED</span><strong id="intelTotal">--</strong><small>Sample records</small></div>
+        <div class="intel-stat"><span>HIGH / CRITICAL</span><strong id="intelHigh">--</strong><small>Simulated severity</small></div>
+        <div class="intel-stat"><span>COUNTRIES</span><strong id="intelCountries">--</strong><small>Sample locations</small></div>
+    </div>
+
+    <div class="intel-map-card">
+        <div class="intel-map-heading"><div><span class="eyebrow">WORLD ACTIVITY OVERVIEW</span><h3>Simulated Threat Events</h3></div><span class="demo-live-tag"><i></i> SAMPLE FEED</span></div>
+        <div class="intel-map" id="intelMap">
+            <div class="map-continent continent-north-america"></div>
+            <div class="map-continent continent-south-america"></div>
+            <div class="map-continent continent-europe"></div>
+            <div class="map-continent continent-africa"></div>
+            <div class="map-continent continent-asia"></div>
+            <div class="map-continent continent-australia"></div>
+            <div class="map-grid-lines"></div>
+            <p class="map-loading" id="intelMapLoading">Loading sample threat events...</p>
+        </div>
+        <div class="intel-legend"><span><i class="severity-dot critical"></i> Critical</span><span><i class="severity-dot high"></i> High</span><span><i class="severity-dot medium"></i> Medium</span><span><i class="severity-dot low"></i> Low</span></div>
+    </div>
+
+    <div class="intel-event-panel">
+        <div class="subsection-heading"><div><span class="eyebrow">INTELLIGENCE RECORDS</span><h3>Event Feed</h3></div><span id="intelFeedType">Demo records</span></div>
+        <div id="intelEventList" class="intel-event-list"><p class="muted-note">Threat events will appear here.</p></div>
+    </div>
+</section>
+
+<section id="digitalForensics" class="premium-page new-forensics-page">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">INVESTIGATION / FILE EVIDENCE</span>
+            <h2>Digital Forensics Lab</h2>
+            <p>Inspect file metadata, identify common file signatures and calculate SHA-256 hashes.</p>
+        </div>
+    </div>
+
+    <div class="demo-disclaimer"><i data-lucide="shield-alert"></i><span>Static inspection only. Files are not executed and this is not a replacement for antivirus or sandbox malware analysis. Maximum file size: 2 MB.</span></div>
+
+    <div class="forensics-workspace">
+        <div class="forensics-upload-card">
+            <div class="forensics-icon"><i data-lucide="file-search"></i></div>
+            <h3>Evidence File Examination</h3>
+            <p>Select a file to inspect its signature, size, entropy and cryptographic hash.</p>
+            <label class="forensics-file-picker" for="forensicFileInput"><i data-lucide="upload-cloud"></i><span id="forensicFileName">Choose evidence file</span><small>Any file type · Up to 2 MB</small></label>
+            <input type="file" id="forensicFileInput" hidden>
+            <button class="primary-btn" id="forensicAnalyzeBtn" type="button"><i data-lucide="scan-search"></i> Examine File</button>
+            <p class="forensics-status" id="forensicStatus">Waiting for a file.</p>
+        </div>
+        <div class="forensics-report-card" id="forensicReport">
+            <div class="empty-forensics"><i data-lucide="file-lock-2"></i><h3>No Evidence Examined</h3><p>Your file investigation report will appear here.</p></div>
+        </div>
+    </div>
+
+    <div class="forensics-history-card">
+        <div class="subsection-heading"><div><span class="eyebrow">CASE RECORDS</span><h3>Recent Evidence Reports</h3></div><button class="secondary-btn" id="refreshForensicHistoryBtn" type="button">Refresh</button></div>
+        <div id="forensicHistoryList" class="forensic-history-list"><p class="muted-note">No evidence reports loaded.</p></div>
+    </div>
+</section>
+
+<section id="attackSurface" class="premium-page new-surface-page">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">ASSET EXPOSURE / LOCAL LAB ASSESSMENT</span>
+            <h2>Attack Surface Discovery</h2>
+            <p>Review common network services on a system you own or are authorised to test.</p>
+        </div>
+    </div>
+
+    <div class="demo-disclaimer"><i data-lucide="lock"></i><span>Safety restriction: active connection checks work only with localhost, private LAN and link-local lab targets. Public internet targets are blocked.</span></div>
+
+    <div class="surface-assessment-card">
+        <div class="surface-card-icon"><i data-lucide="radar"></i></div>
+        <div class="surface-form-content">
+            <span class="eyebrow">AUTHORISED TARGET ONLY</span>
+            <h3>Assess Local Network Exposure</h3>
+            <p>Enter a local IP address or hostname, such as 127.0.0.1 or localhost. NeuralShield checks a limited list of common TCP ports.</p>
+            <div class="surface-input-row">
+                <input id="surfaceTargetInput" type="text" placeholder="Example: 127.0.0.1 or localhost" autocomplete="off">
+                <button class="primary-btn" id="surfaceAssessBtn" type="button"><i data-lucide="scan"></i> Assess Target</button>
+            </div>
+            <p class="surface-status" id="surfaceStatus">Ready for an authorised local lab assessment.</p>
+        </div>
+    </div>
+
+    <div class="surface-result-card" id="surfaceResult">
+        <div class="empty-forensics"><i data-lucide="network"></i><h3>No Assessment Yet</h3><p>Discovered services and recommendations will appear here.</p></div>
+    </div>
+
+    <div class="forensics-history-card">
+        <div class="subsection-heading"><div><span class="eyebrow">ASSESSMENT LOG</span><h3>Recent Target Assessments</h3></div><button class="secondary-btn" id="refreshSurfaceHistoryBtn" type="button">Refresh</button></div>
+        <div id="surfaceHistoryList" class="forensic-history-list"><p class="muted-note">No assessment records loaded.</p></div>
+    </div>
+</section>
+
+<section id="attackLifecycle" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">THREAT INTELLIGENCE / EDUCATION</span>
+            <h2>Attack Lifecycle</h2>
+            <p>Understand the common stages of a cyberattack.</p>
+        </div>
+    </div>
+
+    <div class="premium-intro">
+        <div>
+            <span class="eyebrow">ATTACK CHAIN OVERVIEW</span>
+            <h3>How Cyberattacks Progress</h3>
+            <p>Learn how an attacker may move from collecting information to causing impact.</p>
+        </div>
+        <i data-lucide="git-branch"></i>
+    </div>
+
+    <div class="lifecycle-list premium-lifecycle">
+
+        <div class="lifecycle-step">
+            <span>01</span>
+            <div><h3>Reconnaissance</h3><p>An attacker collects information about a potential target.</p></div>
+            <i data-lucide="search"></i>
+        </div>
+
+        <div class="lifecycle-step">
+            <span>02</span>
+            <div><h3>Preparation</h3><p>The attacker prepares deceptive content, tools or infrastructure.</p></div>
+            <i data-lucide="wrench"></i>
+        </div>
+
+        <div class="lifecycle-step">
+            <span>03</span>
+            <div><h3>Delivery</h3><p>A malicious message, link or attachment is sent to the target.</p></div>
+            <i data-lucide="send"></i>
+        </div>
+
+        <div class="lifecycle-step">
+            <span>04</span>
+            <div><h3>Exploitation</h3><p>The attacker attempts to take advantage of a vulnerability or user action.</p></div>
+            <i data-lucide="bug"></i>
+        </div>
+
+        <div class="lifecycle-step">
+            <span>05</span>
+            <div><h3>Installation</h3><p>Malicious software may be installed on a compromised device.</p></div>
+            <i data-lucide="download"></i>
+        </div>
+
+        <div class="lifecycle-step">
+            <span>06</span>
+            <div><h3>Command and Control</h3><p>A compromised system may communicate with attacker-controlled infrastructure.</p></div>
+            <i data-lucide="radio-tower"></i>
+        </div>
+
+        <div class="lifecycle-step">
+            <span>07</span>
+            <div><h3>Actions and Impact</h3><p>The attacker may attempt data theft, disruption or unauthorized access.</p></div>
+            <i data-lucide="alert-octagon"></i>
+        </div>
+
+    </div>
+
+    <div class="info-panel">
+        <i data-lucide="info"></i>
+        <p>This page is an educational overview of attack stages. NeuralShield AI does not perform live attack tracking or network monitoring.</p>
+    </div>
+</section>
+
+<section id="incidentResponse" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">SECURITY OPERATIONS / RESPONSE</span>
+            <h2>Incident Response Center</h2>
+            <p>Find recommended actions for common cybersecurity incidents.</p>
+        </div>
+    </div>
+
+    <div class="incident-workspace advanced-card">
+
+        <div class="advanced-card-heading">
+            <i data-lucide="shield-alert"></i>
+            <div>
+                <span class="eyebrow">INCIDENT RESPONSE ASSISTANT</span>
+                <h3>Security Incident Guide</h3>
+                <p>Select an incident to receive recommended response steps.</p>
+            </div>
+        </div>
+
+        <label for="incidentType">Select Incident Type</label>
+
+        <select id="incidentType" class="analyzer-input">
+            <option value="phishing">Suspicious Message / Phishing</option>
+            <option value="link">Clicked a Suspicious Link</option>
+            <option value="password">Password or OTP Shared</option>
+            <option value="malware">Suspicious File / Malware</option>
+            <option value="account">Account Compromise</option>
+        </select>
+
+        <button class="primary-btn" id="incidentStartBtn" type="button">
+            <i data-lucide="shield-check"></i> Get Response Steps
+        </button>
+
+        <div class="tool-result" id="incidentResult" style="display:none;"></div>
+
+    </div>
+
+    <div class="info-panel">
+        <i data-lucide="info"></i>
+        <p>These are general awareness recommendations. For financial fraud, contact your bank immediately and report cybercrime through official channels.</p>
+    </div>
+</section>
+
+<section id="analytics" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">SECURITY INTELLIGENCE / REPORTS</span>
+            <h2>Security Analytics</h2>
+            <p>Visual summaries of recorded security analysis activity.</p>
+        </div>
+    </div>
+
+    <div class="analytics-banner">
+        <div>
+            <span class="eyebrow">ANALYSIS OVERVIEW</span>
+            <h3>Security Performance Insights</h3>
+            <p>Monitor saved analysis records and review risk distribution.</p>
+        </div>
+        <i data-lucide="chart-no-axes-combined"></i>
+    </div>
+
+    <div class="dashboard-grid analytics-metrics">
+
+        <div class="stat-card">
+            <i data-lucide="database"></i>
+            <p>Total Analyses</p>
+            <h2 id="analyticsTotal">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <i data-lucide="shield-check"></i>
+            <p>Safe Percentage</p>
+            <h2 id="safePercentage">0%</h2>
+        </div>
+
+        <div class="stat-card">
+            <i data-lucide="alert-triangle"></i>
+            <p>Threat Percentage</p>
+            <h2 id="threatPercentage">0%</h2>
+        </div>
+
+    </div>
+
+    <div class="dashboard-grid analytics-charts">
+
+        <div class="chart-card">
+            <h3><i data-lucide="chart-pie"></i> Risk Analysis</h3>
+            <div class="chart-area">
+                <canvas id="analyticsRiskChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-card">
+            <h3><i data-lucide="chart-column"></i> Daily Analysis Activity</h3>
+            <div class="chart-area">
+                <canvas id="dailyChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="history" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">SECURITY RECORDS / ARCHIVE</span>
+            <h2>Analysis History</h2>
+            <p>Review previously saved security analysis records.</p>
+        </div>
+
+        <button class="secondary-btn" id="clearHistory" type="button">
+            <i data-lucide="trash-2"></i> Clear History
+        </button>
+    </div>
+
+    <div class="history-box premium-history">
+
+        <div class="history-header">
+            <div>
+                <span class="eyebrow">INVESTIGATION ARCHIVE</span>
+                <h3>Saved Analysis Records</h3>
+            </div>
+            <span id="historyCount">0 Records</span>
+        </div>
+
+        <div class="empty-history" id="historyEmpty">
+            <i data-lucide="folder-search"></i>
+            <h3>No Analysis History</h3>
+            <p>Your completed analyses will appear here.</p>
+        </div>
+
+        <div id="historyList"></div>
+
+    </div>
+</section>
+
+<section id="safety" class="premium-page">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">DIGITAL PROTECTION / AWARENESS</span>
+            <h2>Cyber Safety Center</h2>
+            <p>Practical security habits to protect your digital life.</p>
+        </div>
+    </div>
+
+    <div class="safety-banner">
+        <div>
+            <span class="eyebrow">STAY ALERT. STAY PROTECTED.</span>
+            <h3>Your Digital Safety Matters</h3>
+            <p>Small security habits can help prevent common online threats.</p>
+        </div>
+        <i data-lucide="shield-check"></i>
+    </div>
+
+    <div class="tips-grid premium-tips">
+
+        <div class="tip-card">
+            <i data-lucide="key-round"></i>
+            <h3>Protect Your Passwords</h3>
+            <p>Use strong, unique passwords and enable multi-factor authentication.</p>
+        </div>
+
+        <div class="tip-card">
+            <i data-lucide="link"></i>
+            <h3>Check Links Carefully</h3>
+            <p>Verify website addresses before entering personal or financial information.</p>
+        </div>
+
+        <div class="tip-card">
+            <i data-lucide="message-square-warning"></i>
+            <h3>Identify Fake Messages</h3>
+            <p>Be careful with urgent messages, unexpected rewards and suspicious requests.</p>
+        </div>
+
+        <div class="tip-card">
+            <i data-lucide="lock-keyhole"></i>
+            <h3>Never Share OTPs</h3>
+            <p>Never share your OTP, PIN or banking password with anyone.</p>
+        </div>
+
+        <div class="tip-card">
+            <i data-lucide="download"></i>
+            <h3>Safe Downloads</h3>
+            <p>Download applications and files only from trusted sources.</p>
+        </div>
+
+        <div class="tip-card">
+            <i data-lucide="refresh-cw"></i>
+            <h3>Keep Devices Updated</h3>
+            <p>Install security updates to reduce known software vulnerabilities.</p>
+        </div>
+
+    </div>
+
+    <div class="safety-footer">
+        <i data-lucide="shield-check"></i>
+        <div>
+            <h3>Think Before You Click</h3>
+            <p>Verify before you trust. Your digital safety starts with awareness.</p>
+        </div>
+    </div>
+
+</section>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script src="script.js?v=2"></script>
+
+</body>
+</html>
