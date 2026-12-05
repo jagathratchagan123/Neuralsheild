@@ -7,7 +7,7 @@
 
     <title>NeuralShield AI | Cyber Defense Command Center</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=4">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -159,8 +159,28 @@
                     SYSTEM ONLINE
                 </div>
 
-                <div class="profile-icon">
-                    <i data-lucide="user-round"></i>
+                <div class="auth-topbar-controls" id="authGuestControls">
+                    <a href="login.html" class="secondary-btn auth-nav-btn">
+                        <i data-lucide="log-in"></i>
+                        <span>Sign In</span>
+                    </a>
+                    <a href="login.html?mode=register" class="primary-btn auth-nav-btn">
+                        <i data-lucide="user-plus"></i>
+                        <span>Sign Up</span>
+                    </a>
+                </div>
+
+                <div class="auth-topbar-controls" id="authUserControls" hidden>
+                    <a href="login.html" class="user-pill" title="Account session">
+                        <span class="profile-icon">
+                            <i data-lucide="user-round"></i>
+                        </span>
+                        <span id="topbarUsername">Operator</span>
+                    </a>
+                    <button type="button" class="secondary-btn auth-nav-btn" id="logoutBtn">
+                        <i data-lucide="log-out"></i>
+                        <span>Logout</span>
+                    </button>
                 </div>
 
             </div>
@@ -645,6 +665,25 @@
                 <h2 id="riskScore">0%</h2>
             </div>
 
+        </div>
+
+        <div class="result-voice-bar" id="analyzerVoiceBar">
+            <div class="result-voice-status">
+                <i data-lucide="volume-2"></i>
+                <span id="analyzerVoiceStatus">Voice Read-Aloud Ready</span>
+            </div>
+
+            <div class="result-voice-actions">
+                <button class="secondary-btn voice-restart-btn" id="restartAnalyzerVoiceBtn" type="button">
+                    <i data-lucide="rotate-ccw"></i>
+                    <span>Restart Read Aloud</span>
+                </button>
+
+                <button class="secondary-btn voice-stop-btn" id="stopAnalyzerVoiceBtn" type="button">
+                    <i data-lucide="square"></i>
+                    <span>Stop Read Aloud</span>
+                </button>
+            </div>
         </div>
 
         <div class="result-details">
@@ -1482,7 +1521,7 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=4"></script>
 
 </body>
 </html>

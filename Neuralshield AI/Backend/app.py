@@ -43,7 +43,8 @@ CORS(
     supports_credentials=True,
     origins=[
         "http://127.0.0.1:5500",
-        "http://localhost:5500"
+        "http://localhost:5500",
+        r"^http://(localhost|127\.0\.0\.1)(:\d+)?$"
     ]
 )
 
@@ -214,6 +215,7 @@ def register():
     if not created:
         return jsonify({
             "success": False,
+            "already_exists": True,
             "message": "This email is already registered."
         }), 409
 
@@ -249,6 +251,7 @@ def login():
 
     session["user_id"] = user["id"]
     session["username"] = user["username"]
+    session["email"] = user["email"]
 
     return jsonify({
         "success": True,
@@ -284,7 +287,8 @@ def current_user():
         "success": True,
         "user": {
             "id": session["user_id"],
-            "username": session.get("username")
+            "username": session.get("username"),
+            "email": session.get("email")
         }
     })
 

@@ -3,7 +3,8 @@
    NEURALSHIELD AI - COMPLETE FRONTEND JAVASCRIPT
    ===================================================== */
 
-const API_URL = "http://127.0.0.1:5000";
+const API_HOST = window.location.hostname === "localhost" ? "localhost" : "127.0.0.1";
+const API_URL = `http://${API_HOST}:5000`;
 
 let riskChart = null;
 let categoryChart = null;
@@ -162,7 +163,7 @@ function showPage(pageId) {
    3. SIDEBAR AND NAVIGATION EVENTS
    ===================================================== */
 
-document.addEventListener("click", function(event) {
+document.addEventListener("click", function (event) {
     const navLink = event.target.closest(".nav-link");
 
     if (navLink) {
@@ -287,7 +288,7 @@ function updateCharacterCount() {
 
 $("threatInput")?.addEventListener("input", updateCharacterCount);
 
-$("fileInput")?.addEventListener("change", function() {
+$("fileInput")?.addEventListener("change", function () {
     const file = this.files?.[0];
 
     setText("fileName", file ? file.name : "No file selected");
@@ -367,6 +368,7 @@ function hideAnalysisResult() {
     }
 
     currentAnalysis = null;
+    stopAnalyzerSpeech("Voice Read-Aloud Ready");
 
     sessionStorage.removeItem("nsLastAnalysis");
 }
@@ -450,6 +452,103 @@ function displayAnalysisResult(data) {
 }
 
 /* =====================================================
+/* =====================================================
+   6A. THREAT ANALYZER VOICE READ-ALOUD
+   ===================================================== */
+
+function updateAnalyzerVoiceStatus(message) {
+    const statusEl = $("analyzerVoiceStatus");
+    if (statusEl) {
+        statusEl.textContent = message;
+    }
+}
+
+function formatSpeechItems(items, fallbackText) {
+    if (!Array.isArray(items) || items.length === 0) {
+        return fallbackText;
+    }
+
+    return items
+        .map(item => String(item ?? "")
+            .replace(/https?:\/\/\S+/gi, "link")
+            .replace(/[*#_`]/g, " ")
+            .trim()
+        )
+        .filter(Boolean)
+        .join(". ");
+}
+
+function buildAnalyzerSpeechText(data) {
+    if (!data || typeof data !== "object") {
+        return "";
+    }
+
+    const indicatorsText = formatSpeechItems(
+        data.reasons,
+        "No suspicious indicators were returned."
+    );
+    const recommendationsText = formatSpeechItems(
+        data.recommendations,
+        "Continue following safe online practices."
+    );
+
+    return `Detected indicators. ${indicatorsText}. Recommendations. ${recommendationsText}.`;
+}
+
+function stopAnalyzerSpeech(statusMessage = "Read aloud stopped.") {
+    if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+    }
+    updateAnalyzerVoiceStatus(statusMessage);
+}
+
+function speakAnalyzerResults(data = currentAnalysis) {
+    if (!("speechSynthesis" in window)) {
+        updateAnalyzerVoiceStatus("Voice read-aloud is not supported in this browser.");
+        return;
+    }
+
+    const speechText = buildAnalyzerSpeechText(data);
+    if (!speechText) {
+        updateAnalyzerVoiceStatus("Run an analysis first to hear the results.");
+        return;
+    }
+
+    window.speechSynthesis.cancel();
+
+    const utterance = new SpeechSynthesisUtterance(speechText);
+    utterance.lang = "en-IN";
+    utterance.rate = 1;
+    utterance.pitch = 1;
+    utterance.volume = 1;
+
+    utterance.onstart = () => {
+        updateAnalyzerVoiceStatus("Reading detected indicators and recommendations...");
+    };
+
+    utterance.onend = () => {
+        updateAnalyzerVoiceStatus("Finished reading analysis results.");
+    };
+
+    utterance.onerror = event => {
+        if (event?.error === "canceled" || event?.error === "interrupted") {
+            return;
+        }
+        updateAnalyzerVoiceStatus("Could not play voice read-aloud.");
+    };
+
+    window.speechSynthesis.speak(utterance);
+}
+
+$("stopAnalyzerVoiceBtn")?.addEventListener("click", () => {
+    stopAnalyzerSpeech("Read aloud stopped.");
+});
+
+$("restartAnalyzerVoiceBtn")?.addEventListener("click", () => {
+    speakAnalyzerResults(currentAnalysis);
+});
+
+/* =====================================================
    7. RUN THREAT ANALYSIS
    ===================================================== */
 
@@ -466,6 +565,7 @@ async function analyzeThreat() {
     const button = $("analyzeButton");
 
     analysisInProgress = true;
+    stopAnalyzerSpeech("Analyzing content...");
 
     if (button) {
         button.disabled = true;
@@ -486,6 +586,7 @@ async function analyzeThreat() {
         }
 
         displayAnalysisResult(data);
+        speakAnalyzerResults(data);
 
         await Promise.allSettled([
             loadDashboard(),
@@ -516,7 +617,7 @@ async function analyzeThreat() {
     }
 }
 
-$("analyzeButton")?.addEventListener("click", function(event) {
+$("analyzeButton")?.addEventListener("click", function (event) {
     event.preventDefault();
     event.stopPropagation();
 
@@ -545,7 +646,7 @@ $("understandBtn")?.addEventListener("click", () => {
    ===================================================== */
 
 // Display selected network log filename.
-$("networkLogFile")?.addEventListener("change", function() {
+$("networkLogFile")?.addEventListener("change", function () {
     const file = this.files?.[0];
 
     setText(
@@ -772,7 +873,7 @@ async function analyzeNetworkLogs() {
 }
 
 // Connect Network Analyze button.
-$("networkAnalyzeBtn")?.addEventListener("click", function(event) {
+$("networkAnalyzeBtn")?.addEventListener("click", function (event) {
     event.preventDefault();
     event.stopPropagation();
 
@@ -1915,6 +2016,65 @@ async function checkBackend() {
 }
 
 /* =====================================================
+   18A. AUTHENTICATION & TOPBAR USER STATE
+   ===================================================== */
+
+async function loadCurrentUser() {
+    const guestControls = $("authGuestControls");
+    const userControls = $("authUserControls");
+    const usernameEl = $("topbarUsername");
+
+    try {
+        const data = await apiRequest("/me");
+        if (data?.success && data?.user) {
+            localStorage.setItem("nsAuthUser", JSON.stringify(data.user));
+            if (guestControls) guestControls.hidden = true;
+            if (userControls) userControls.hidden = false;
+            if (usernameEl) usernameEl.textContent = data.user.username || "Operator";
+            refreshIcons();
+            return data.user;
+        }
+    } catch {
+        if (window.location.protocol === "file:") {
+            try {
+                const cachedUser = JSON.parse(localStorage.getItem("nsAuthUser") || "null");
+                if (cachedUser?.username) {
+                    if (guestControls) guestControls.hidden = true;
+                    if (userControls) userControls.hidden = false;
+                    if (usernameEl) usernameEl.textContent = cachedUser.username;
+                    refreshIcons();
+                    return cachedUser;
+                }
+            } catch {
+                // Ignore malformed cached user.
+            }
+        } else {
+            localStorage.removeItem("nsAuthUser");
+        }
+    }
+
+    if (guestControls) guestControls.hidden = false;
+    if (userControls) userControls.hidden = true;
+    refreshIcons();
+    return null;
+}
+
+$("logoutBtn")?.addEventListener("click", async () => {
+    try {
+        await apiRequest("/logout", { method: "POST" });
+        localStorage.removeItem("nsAuthUser");
+        await loadCurrentUser();
+        await Promise.allSettled([
+            loadDashboard(),
+            loadHistory(),
+            loadAnalytics()
+        ]);
+    } catch (error) {
+        console.error("Logout failed:", error);
+    }
+});
+
+/* =====================================================
    19. APPLICATION STARTUP AND RESULT RESTORATION
    ===================================================== */
 
@@ -1967,6 +2127,7 @@ async function initializeApplication() {
     }
 
     await checkBackend();
+    await loadCurrentUser();
 
     await Promise.allSettled([
         loadDashboard(),
@@ -1977,7 +2138,7 @@ async function initializeApplication() {
     console.log("NeuralShield AI frontend initialized.");
 }
 
-window.addEventListener("beforeunload", function() {
+window.addEventListener("beforeunload", function () {
     console.log("NeuralShield page is unloading.");
 });
 

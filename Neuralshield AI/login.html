@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuralShield AI | Sign In & Registration</title>
+
+    <link rel="stylesheet" href="Style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="auth-body">
+
+<div class="background-glow"></div>
+<div class="particles"></div>
+
+<div class="auth-wrapper">
+    <header class="auth-topbar">
+        <a href="index.html" class="auth-brand-link">
+            <div class="brand-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+            <div class="brand-text">
+                <h2>NEURAL<span>SHIELD</span></h2>
+                <small>AI CYBER DEFENSE</small>
+            </div>
+        </a>
+
+        <div class="auth-topbar-actions">
+            <div class="top-status" id="authBackendStatus">
+                <span class="status-dot"></span>
+                <span>CHECKING API...</span>
+            </div>
+            <a href="index.html" class="secondary-btn auth-back-btn">
+                <i data-lucide="arrow-left"></i>
+                <span>Command Center</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="auth-shell">
+        <section class="auth-info-panel">
+            <div class="hero-badge">
+                <span class="status-dot"></span>
+                SECURE ACCESS PORTAL
+            </div>
+
+            <h1>
+                Defend Your Workspace With
+                <span>NeuralShield AI</span>
+            </h1>
+
+            <p>
+                Sign in to access your personal threat analysis history, submit detection feedback,
+                and store digital forensics and attack surface reports under your account.
+            </p>
+
+            <div class="auth-feature-list">
+                <div class="auth-feature-item">
+                    <i data-lucide="history"></i>
+                    <div>
+                        <strong>Personal Analysis History</strong>
+                        <span>Keep your phishing, URL, and message scans isolated to your account.</span>
+                    </div>
+                </div>
+
+                <div class="auth-feature-item">
+                    <i data-lucide="file-search"></i>
+                    <div>
+                        <strong>Forensics &amp; Asset Reports</strong>
+                        <span>Track SHA-256 file inspections and local lab assessments securely.</span>
+                    </div>
+                </div>
+
+                <div class="auth-feature-item">
+                    <i data-lucide="lock-keyhole"></i>
+                    <div>
+                        <strong>Protected Session Authentication</strong>
+                        <span>Hashed passwords and HTTP-only session cookies powered by Flask.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="auth-card" aria-label="Authentication">
+            <div class="auth-card-header">
+                <span class="eyebrow" id="authEyebrow">OPERATOR AUTHENTICATION</span>
+                <h2 id="authHeading">Sign In to NeuralShield</h2>
+                <p id="authSubheading">Enter your registered email and password to continue.</p>
+            </div>
+
+            <div class="auth-session-banner" id="activeSessionBanner" hidden>
+                <div class="auth-session-info">
+                    <i data-lucide="user-check"></i>
+                    <div>
+                        <strong>Signed in as <span id="activeSessionUser">Operator</span></strong>
+                        <small id="activeSessionEmail"></small>
+                    </div>
+                </div>
+                <div class="auth-session-actions">
+                    <a href="index.html" class="primary-btn auth-compact-btn">
+                        <i data-lucide="layout-dashboard"></i>
+                        <span>Open App</span>
+                    </a>
+                    <button type="button" class="secondary-btn auth-compact-btn" id="authLogoutBtn">
+                        <i data-lucide="log-out"></i>
+                        <span>Sign Out</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+                <button
+                    type="button"
+                    class="auth-tab active"
+                    id="loginTabBtn"
+                    data-mode="login"
+                    role="tab"
+                    aria-selected="true"
+                >
+                    <i data-lucide="log-in"></i>
+                    <span>Sign In</span>
+                </button>
+                <button
+                    type="button"
+                    class="auth-tab"
+                    id="registerTabBtn"
+                    data-mode="register"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i data-lucide="user-plus"></i>
+                    <span>Sign Up</span>
+                </button>
+            </div>
+
+            <div class="auth-alert" id="authAlert" role="alert" hidden></div>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm" class="auth-form" novalidate>
+                <div class="auth-field">
+                    <label for="loginEmail">Email Address</label>
+                    <div class="auth-input-wrap">
+                        <i data-lucide="mail"></i>
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            name="email"
+                            placeholder="operator@neuralshield.ai"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="auth-field">
+                    <label for="loginPassword">Password</label>
+                    <div class="auth-input-wrap">
+                        <i data-lucide="lock"></i>
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="loginPassword"
+                            aria-label="Toggle password visibility"
+                        >
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-btn auth-submit-btn" id="loginSubmitBtn">
+                    <i data-lucide="shield-check"></i>
+                    <span>Sign In</span>
+                </button>
+
+                <p class="auth-switch-text">
+                    New user without an account?
+                    <button type="button" class="auth-link-btn" data-switch="register">
+                        Create an account
+                    </button>
+                </p>
+            </form>
+
+            <!-- REGISTRATION / SIGN UP FORM -->
+            <form id="registerForm" class="auth-form" hidden novalidate>
+                <div class="auth-field">
+                    <label for="regUsername">Username</label>
+                    <div class="auth-input-wrap">
+                        <i data-lucide="user"></i>
+                        <input
+                            type="text"
+                            id="regUsername"
+                            name="username"
+                            placeholder="Choose a display name"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="auth-field">
+                    <label for="regEmail">Email Address</label>
+                    <div class="auth-input-wrap">
+                        <i data-lucide="mail"></i>
+                        <input
+                            type="email"
+                            id="regEmail"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="auth-field">
+                    <label for="regPassword">Password <small>(min 8 characters)</small></label>
+                    <div class="auth-input-wrap">
+                        <i data-lucide="lock"></i>
+                        <input
+                            type="password"
+                            id="regPassword"
+                            name="password"
+                            placeholder="At least 8 characters"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="regPassword"
+                            aria-label="Toggle password visibility"
+                        >
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="auth-field">
+                    <label for="regConfirmPassword">Confirm Password</label>
+                    <div class="auth-input-wrap">
+                        <i data-lucide="shield-alert"></i>
+                        <input
+                            type="password"
+                            id="regConfirmPassword"
+                            name="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="regConfirmPassword"
+                            aria-label="Toggle password visibility"
+                        >
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary-btn auth-submit-btn" id="registerSubmitBtn">
+                    <i data-lucide="user-plus"></i>
+                    <span>Create Account</span>
+                </button>
+
+                <p class="auth-switch-text">
+                    Already created an account?
+                    <button type="button" class="auth-link-btn" data-switch="login">
+                        Sign in instead
+                    </button>
+                </p>
+            </form>
+        </section>
+    </main>
+</div>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="auth.js"></script>
+</body>
+</html>
+
